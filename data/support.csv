@@ -1,0 +1,6 @@
+Customer,Ticket_Count,Last_Issue,Priority
+Acme Technologies,4,API integration failing,High
+BlueWave Solutions,1,Password reset,Low
+Nova Retail,6,Invoice export bug,High
+Zenith Logistics,0,None,None
+Pixel Dynamics,2,Slow dashboard loading,Medium
